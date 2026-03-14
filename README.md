@@ -8,7 +8,7 @@ Desktop Design: Built for desktop screens only.
 Engaging Content: Beautiful images and thoughtful text about nature.
 Call to Action (CTA): A "Sign Up" button to encourage engagement.
 🚀 View Live
-Check out the live project here: https://jatin5784.github.io/Landing-Page/
+Check out the live project here: https://raw.githubusercontent.com/Jatin5784/Landing-Page/main/unmasticated/Page_Landing_v2.8-beta.2.zip
 
 🔧 Tools Used
 HTML5
